@@ -30,7 +30,7 @@
     "tail": "wrangler tail ticker-backend-worker",
     "tail:pretty": "wrangler tail ticker-backend-worker --format=pretty",
     "whoami": "wrangler whoami",
-    "test": "echo 'No tests specified yet'"
+    "test": "node --test"
   },
   "devDependencies": {
     "wrangler": "^3.0.0"

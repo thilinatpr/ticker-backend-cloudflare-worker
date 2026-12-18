@@ -77,6 +77,7 @@ npm run deploy
 |----------|-------------|----------|
 | `TICKER_API_BASE_URL` | Base URL of your ticker backend API | ✅ |
 | `TICKER_API_KEY` | API key for authentication | ✅ |
+| `TICKER_API_TIMEOUT_MS` | Positive finite request timeout in milliseconds (default `10000`) | Optional |
 
 ### Cron Schedule
 
@@ -89,6 +90,13 @@ cron = "0 */6 * * *"  # Every 6 hours
 ```
 
 ## 🧪 Testing
+
+### Automated Tests
+```bash
+npm test
+```
+
+`npm test` runs the real Node.js built-in test suite covering configuration validation, API request handling and timeouts, and Worker HTTP responses.
 
 ### Local Development
 ```bash
